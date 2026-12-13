@@ -9,16 +9,22 @@
       name="description"
       content="Encuentra rodilleras, tobilleras, musleras y accesorios deportivos CORRY SPORT. Explora 52 productos, elige tu talla y consulta tu pedido por WhatsApp."
     >
-    <link rel="icon" href="assets/corry-symbol-red.svg" type="image/svg+xml">
-    <link rel="preload" href="assets/corry-athlete-futurista.png" as="image" fetchpriority="high">
+    <link rel="icon" href="assets/corry-christmas-favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/christmas-athlete-man.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="assets/christmas-athlete-woman.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="assets/fonts/barlow-condensed-900-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/bodoni-moda-latin-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="hero-reference.css">
     <link rel="stylesheet" href="future.css">
     <link rel="stylesheet" href="light-theme.css">
     <link rel="stylesheet" href="catalog-updates.css">
     <link rel="stylesheet" href="floating-contact.css">
+    <link rel="stylesheet" href="christmas-integrated.css?v=20261206-greenery">
+    <link rel="stylesheet" href="holiday-snow.css?v=20261206-snow">
     <script src="products.js" defer></script>
     <script src="script.js" defer></script>
+    <script src="holiday-snow.js?v=20261206-snow" defer></script>
   </head>
 
   <body>
@@ -32,7 +38,7 @@
     <header class="header">
       <nav class="container nav" aria-label="Navegación principal">
         <a class="brand" href="#inicio" aria-label="CORRY SPORT, inicio">
-          <img class="brand-symbol" src="assets/corry-symbol-red.svg" width="29" height="52" alt=""><img class="brand-wordmark" src="assets/corry-wordmark-ink.svg" width="162" height="16" alt="CORRY SPORT">
+          <svg class="brand-symbol" viewBox="480 200 550 840" width="550" height="840" aria-hidden="true" focusable="false"><defs><clipPath id="christmas-brand-1"><rect x="480" y="200" width="550" height="840"/></clipPath></defs><image href="assets/christmas-logo.jpg" width="1600" height="1600" clip-path="url(#christmas-brand-1)"/></svg><img class="brand-wordmark" src="assets/corry-wordmark-ink.svg" width="162" height="16" alt="CORRY SPORT">
         </a>
 
         <button
@@ -60,32 +66,74 @@
     </header>
 
     <main>
-      <section class="campaign" id="inicio" aria-labelledby="heroTitle">
-        <div class="campaign-stage">
-          <div class="campaign-image"><img src="assets/corry-athlete-futurista.png" width="1448" height="1086" alt="Atleta de la campaña CORRY SPORT en posición de sprint, con ropa negra y un gimnasio iluminado en rojo" fetchpriority="high"></div>
-          <div class="campaign-slash" aria-hidden="true"></div>
-          <div class="container campaign-layout">
-            <div class="campaign-copy">
-              <div class="campaign-brand" aria-label="CORRY SPORT"><span class="brand-orbit" aria-hidden="true"></span><img src="assets/corry-logo-red.svg" width="120" height="121" alt="CORRY SPORT"><span class="brand-edition">EQUIPANDO CAMPEONES</span></div>
-              <p class="campaign-kicker"><span></span> EQUIPAMIENTO DEPORTIVO / CORRY SPORT</p>
-              <h1 id="heroTitle"><span>MEJORA TU RENDIMIENTO</span><strong>SUPERA TUS LÍMITES</strong></h1>
-              <p class="campaign-ribbon">ACCESORIOS DEPORTIVOS PARA CADA ENTRENAMIENTO</p>
-              <div class="campaign-benefits">
-                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m16 3 11 5v8c0 6-6 10-11 13C11 26 5 22 5 16V8Z"/><path d="m11 15 4 4 7-8"/></svg><span>PROTECCIÓN<br>SUPERIOR</span></div>
-                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m11 19 3-8-3-6-5 2-3 13c3 8 20 10 26 1l-1-7-5-2-7 5M6 8l4 2M16 20c3-4 6-5 10-2"/></svg><span>DURABILIDAD<br>GARANTIZADA</span></div>
-                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m16 2 4 3 5 1 1 5 3 4-3 4-1 5-5 1-4 3-4-3-5-1-1-5-3-4 3-4 1-5 5-1Z"/><path d="m16 8 2 4 4 1-3 3 .5 5-3.5-2-3.5 2 .5-5-3-3 4-1Z"/></svg><span>MÁXIMA<br>CALIDAD</span></div>
-              </div>
-              <p class="campaign-motto">EQUIPANDO CAMPEONES<span aria-hidden="true"> / / /</span></p>
-              <div class="campaign-actions">
+      <section class="campaign christmas-campaign" id="inicio" aria-labelledby="heroTitle">
+        <div class="holiday-stage">
+          <div class="holiday-snowfall is-paused" aria-hidden="true">
+            <span class="holiday-snow-path" style="--snow-x:2%;--snow-phase:-0.137;--snow-speed:0.5;--snow-size:3px;--snow-alpha:0.48;--snow-rest:8%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:39%;--snow-phase:-0.31;--snow-speed:0.75;--snow-size:4px;--snow-alpha:0.6;--snow-rest:31%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:76%;--snow-phase:-0.483;--snow-speed:1;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:54%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:17%;--snow-phase:-0.656;--snow-speed:1;--snow-size:11px;--snow-alpha:0.52;--snow-rest:77%;--snow-drift:-29px;"><span class="holiday-snow-grain is-crystal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 2v20M3.34 7l17.32 10M3.34 17l17.32-10M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4 1-1-4M20 14l-4-1 1 4M4 14l4-1-1 4M20 10l-4 1 1-4"/></svg></span></span>
+            <span class="holiday-snow-path" style="--snow-x:54%;--snow-phase:-0.829;--snow-speed:0.75;--snow-size:3px;--snow-alpha:0.48;--snow-rest:19%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:91%;--snow-phase:-0.002;--snow-speed:1;--snow-size:4px;--snow-alpha:0.6;--snow-rest:42%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:32%;--snow-phase:-0.175;--snow-speed:0.5;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:65%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:69%;--snow-phase:-0.348;--snow-speed:0.75;--snow-size:5px;--snow-alpha:0.68;--snow-rest:88%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:10%;--snow-phase:-0.521;--snow-speed:1;--snow-size:3px;--snow-alpha:0.48;--snow-rest:30%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:47%;--snow-phase:-0.694;--snow-speed:0.5;--snow-size:4px;--snow-alpha:0.6;--snow-rest:53%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:84%;--snow-phase:-0.867;--snow-speed:1;--snow-size:11px;--snow-alpha:0.52;--snow-rest:76%;--snow-drift:24px;"><span class="holiday-snow-grain is-crystal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 2v20M3.34 7l17.32 10M3.34 17l17.32-10M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4 1-1-4M20 14l-4-1 1 4M4 14l4-1-1 4M20 10l-4 1 1-4"/></svg></span></span>
+            <span class="holiday-snow-path" style="--snow-x:25%;--snow-phase:-0.04;--snow-speed:1;--snow-size:5px;--snow-alpha:0.68;--snow-rest:18%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:62%;--snow-phase:-0.213;--snow-speed:0.5;--snow-size:3px;--snow-alpha:0.48;--snow-rest:41%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:3%;--snow-phase:-0.386;--snow-speed:0.75;--snow-size:4px;--snow-alpha:0.6;--snow-rest:64%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:40%;--snow-phase:-0.559;--snow-speed:1;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:87%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:77%;--snow-phase:-0.732;--snow-speed:0.5;--snow-size:5px;--snow-alpha:0.68;--snow-rest:29%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:18%;--snow-phase:-0.905;--snow-speed:0.75;--snow-size:3px;--snow-alpha:0.48;--snow-rest:52%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:55%;--snow-phase:-0.078;--snow-speed:1;--snow-size:11px;--snow-alpha:0.52;--snow-rest:75%;--snow-drift:-19px;"><span class="holiday-snow-grain is-crystal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 2v20M3.34 7l17.32 10M3.34 17l17.32-10M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4 1-1-4M20 14l-4-1 1 4M4 14l4-1-1 4M20 10l-4 1 1-4"/></svg></span></span>
+            <span class="holiday-snow-path" style="--snow-x:92%;--snow-phase:-0.251;--snow-speed:0.5;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:17%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:33%;--snow-phase:-0.424;--snow-speed:0.75;--snow-size:5px;--snow-alpha:0.68;--snow-rest:40%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:70%;--snow-phase:-0.597;--snow-speed:1;--snow-size:3px;--snow-alpha:0.48;--snow-rest:63%;--snow-drift:14px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:11%;--snow-phase:-0.77;--snow-speed:0.5;--snow-size:4px;--snow-alpha:0.6;--snow-rest:86%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:48%;--snow-phase:-0.943;--snow-speed:0.75;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:28%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:85%;--snow-phase:-0.116;--snow-speed:1;--snow-size:5px;--snow-alpha:0.68;--snow-rest:51%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:26%;--snow-phase:-0.289;--snow-speed:1;--snow-size:11px;--snow-alpha:0.52;--snow-rest:74%;--snow-drift:14px;"><span class="holiday-snow-grain is-crystal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 2v20M3.34 7l17.32 10M3.34 17l17.32-10M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4 1-1-4M20 14l-4-1 1 4M4 14l4-1-1 4M20 10l-4 1 1-4"/></svg></span></span>
+            <span class="holiday-snow-path" style="--snow-x:63%;--snow-phase:-0.462;--snow-speed:0.75;--snow-size:4px;--snow-alpha:0.6;--snow-rest:16%;--snow-drift:-19px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:4%;--snow-phase:-0.635;--snow-speed:1;--snow-size:2.5px;--snow-alpha:0.44;--snow-rest:39%;--snow-drift:24px;"><span class="holiday-snow-grain"></span></span>
+            <span class="holiday-snow-path" style="--snow-x:41%;--snow-phase:-0.808;--snow-speed:0.5;--snow-size:5px;--snow-alpha:0.68;--snow-rest:62%;--snow-drift:-29px;"><span class="holiday-snow-grain"></span></span>
+          </div>
+          <div class="holiday-greenery-layer" aria-hidden="true">
+            <img class="holiday-greenery holiday-greenery-top" src="assets/christmas-pine-corner.webp" width="1254" height="1254" alt="" decoding="async" fetchpriority="low">
+            <img class="holiday-greenery holiday-greenery-bottom" src="assets/christmas-pine-corner.webp" width="1254" height="1254" alt="" decoding="async" fetchpriority="low">
+            <span class="holiday-flake holiday-flake-one"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M16 3v26M4.7 9.5l22.6 13M4.7 22.5l22.6-13M12 6l4 4 4-4M12 26l4-4 4 4M7 10l1.5 5.5L3 17M25 22l-1.5-5.5L29 15M7 22l5.5-1.5L11 26M25 10l-5.5 1.5L21 6"/></svg></span>
+            <span class="holiday-flake holiday-flake-two"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M16 3v26M4.7 9.5l22.6 13M4.7 22.5l22.6-13M12 6l4 4 4-4M12 26l4-4 4 4M7 10l1.5 5.5L3 17M25 22l-1.5-5.5L29 15M7 22l5.5-1.5L11 26M25 10l-5.5 1.5L21 6"/></svg></span>
+          </div>
+          <div class="holiday-ornaments" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9 5l3 3 3-3M9 19l3-3 3 3"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9 5l3 3 3-3M9 19l3-3 3 3"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9 5l3 3 3-3M9 19l3-3 3 3"/></svg></span></div>
+          <div class="holiday-athlete holiday-athlete-man">
+            <img src="assets/christmas-athlete-man.webp" width="1024" height="1536" alt="Deportista con gorro navideño, mancuerna y soporte deportivo para el codo" fetchpriority="high" decoding="async">
+          </div>
+          <div class="holiday-copy">
+            <div class="campaign-brand christmas-brand" aria-label="CORRY SPORT, edición Navidad">
+            <span class="brand-orbit" aria-hidden="true"></span>
+            <svg class="christmas-main-logo" viewBox="280 200 1060 990" width="1060" height="990" aria-hidden="true" focusable="false"><defs><clipPath id="christmas-main-logo"><rect x="280" y="200" width="1060" height="990"/></clipPath></defs><image href="assets/christmas-logo.jpg" width="1600" height="1600" clip-path="url(#christmas-main-logo)"/></svg>
+            <span class="brand-edition">EQUIPANDO CAMPEONES</span>
+          </div>
+            <h1 class="holiday-title" id="heroTitle">
+              <span class="holiday-intro"><span>Esta</span> Navidad</span>
+              <span class="holiday-gift">REGALA</span>
+              <strong class="holiday-wellness">BIENESTAR</strong>
+            </h1>
+            <p class="holiday-tagline">Festeja estas fiestas<br>acompañado con <strong>CORRY SPORT</strong></p>
+            <div class="campaign-actions">
                 <a class="campaign-cta" href="#catalogo">EXPLORA EL CATÁLOGO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
                 <a class="campaign-secondary" href="#comprar">Cómo hacer tu pedido <span aria-hidden="true"><svg class="campaign-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
               </div>
-            </div>
           </div>
-          <span class="campaign-tech" aria-hidden="true">CORRY SPORT / ALTO RENDIMIENTO <i></i></span>
-          <a class="campaign-badge" href="#catalogo"><small>PRODUCTOS DEPORTIVOS Y</small><strong>MUCHO MÁS.</strong><span aria-hidden="true"><svg class="campaign-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
-          <span class="campaign-corner" aria-hidden="true">ENTRENA. AVANZA. SUPÉRATE. <i></i></span>
+          <div class="holiday-athlete holiday-athlete-woman">
+            <img src="assets/christmas-athlete-woman.webp" width="1024" height="1536" alt="Deportista con gorro navideño, mancuerna, guantes y soporte deportivo para el codo" fetchpriority="high" decoding="async">
+          </div>
         </div>
+        <div class="container christmas-controls"><div class="campaign-benefits">
+                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m16 3 11 5v8c0 6-6 10-11 13C11 26 5 22 5 16V8Z"/><path d="m11 15 4 4 7-8"/></svg><span>PROTECCIÓN<br>SUPERIOR</span></div>
+                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m11 19 3-8-3-6-5 2-3 13c3 8 20 10 26 1l-1-7-5-2-7 5M6 8l4 2M16 20c3-4 6-5 10-2"/></svg><span>DURABILIDAD<br>GARANTIZADA</span></div>
+                <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m16 2 4 3 5 1 1 5 3 4-3 4-1 5-5 1-4 3-4-3-5-1-1-5-3-4 3-4 1-5 5-1Z"/><path d="m16 8 2 4 4 1-3 3 .5 5-3.5-2-3.5 2 .5-5-3-3 4-1Z"/></svg><span>MÁXIMA<br>CALIDAD</span></div>
+              </div></div>
         <div class="campaign-services"><div class="container">
           <a href="https://wa.me/51916852942"><svg class="whatsapp-brand-icon" viewBox="0 0 16 16" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg><span>CONTÁCTANOS POR WHATSAPP</span><b aria-hidden="true"><svg class="campaign-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></b></a>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span>DISPONIBILIDAD TODOS LOS DÍAS</span></span>
@@ -314,7 +362,7 @@
       <div class="container">
         <div class="footer-top">
           <a href="#inicio" class="brand" aria-label="CORRY SPORT, inicio">
-            <img class="brand-symbol" src="assets/corry-symbol-red.svg" width="29" height="52" alt=""><img class="brand-wordmark" src="assets/corry-wordmark-ink.svg" width="162" height="16" alt="CORRY SPORT">
+            <svg class="brand-symbol" viewBox="480 200 550 840" width="550" height="840" aria-hidden="true" focusable="false"><defs><clipPath id="christmas-brand-2"><rect x="480" y="200" width="550" height="840"/></clipPath></defs><image href="assets/christmas-logo.jpg" width="1600" height="1600" clip-path="url(#christmas-brand-2)"/></svg><img class="brand-wordmark" src="assets/corry-wordmark-ink.svg" width="162" height="16" alt="CORRY SPORT">
           </a>
           <p>EQUIPANDO CAMPEONES.</p>
           <a href="#inicio" class="back-top">Volver arriba <svg class="ui-icon icon-arrow-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a>

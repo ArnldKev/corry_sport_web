@@ -1,0 +1,56 @@
+/* Original Christmas artwork is framed with native SVG viewports.
+   Faces, poses and lettering come directly from the owner's supplied image. */
+.christmas-campaign {background:#fff;border-top:1px solid #f0e7e8;}
+.christmas-sr-only {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;}
+.christmas-brand-row {display:flex;justify-content:center;padding:14px 20px 12px;background:linear-gradient(90deg,#fbfcfd,#fff 30%,#fff 70%,#fbfcfd);}
+.christmas-brand.campaign-brand {margin:0;gap:5px;width:auto;}
+.christmas-main-logo {display:block;width:112px;height:105px;}
+.christmas-brand .brand-edition {font:7px Consolas,'Courier New',monospace;letter-spacing:1.6px;color:#797380;}
+.brand .brand-symbol,.nav .brand .brand-symbol {display:block;width:34px;height:52px;flex-shrink:0;mix-blend-mode:multiply;}
+.christmas-art-wrap {width:100%;max-width:1920px;margin-inline:auto;background:#fff;overflow:hidden;}
+.christmas-art {display:block;width:100%;height:auto;aspect-ratio:1600/545;}
+.christmas-mobile-art {display:none;}
+.christmas-controls {display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:40px;padding-block:20px;}
+.christmas-controls .campaign-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:0;margin:0;}
+.christmas-controls .campaign-benefits>div {padding:13px 9px;min-height:60px;justify-content:center;gap:9px;}
+.christmas-controls .campaign-benefits span {font-size:9px;}
+.christmas-controls .campaign-benefits svg {width:27px;height:29px;}
+.christmas-controls .campaign-actions {display:flex;align-items:center;justify-content:flex-end;gap:24px;margin:0;}
+.christmas-controls .campaign-cta {font-size:10px;gap:21px;padding:15px 18px;white-space:nowrap;}
+.christmas-controls .campaign-secondary {font-size:10px;gap:10px;white-space:nowrap;}
+.christmas-campaign .campaign-services {border-top-width:0;}
+@media(max-width:1100px) {
+  .christmas-controls {grid-template-columns:1fr;gap:17px;padding-block:18px;max-width:760px;}
+  .christmas-controls .campaign-benefits {order:2;}
+  .christmas-controls .campaign-actions {justify-content:center;}
+}
+@media(max-width:760px) {
+  .brand .brand-symbol,.nav .brand .brand-symbol {width:27px;height:43px;}
+  .christmas-brand-row {padding:12px 16px 10px;}
+  .christmas-main-logo {width:92px;height:86px;}
+  .christmas-brand .brand-edition {font-size:6px;letter-spacing:1.1px;}
+  .christmas-controls {gap:15px;padding-block:16px;}
+  .christmas-controls .campaign-actions {gap:16px;}
+  .christmas-controls .campaign-cta {font-size:8px;gap:12px;padding:12px 14px;min-height:46px;}
+  .christmas-controls .campaign-secondary {font-size:9px;gap:9px;}
+  .christmas-controls .campaign-benefits {gap:6px;}
+  .christmas-controls .campaign-benefits>div {padding:10px 5px;min-height:53px;gap:5px;}
+  .christmas-controls .campaign-benefits span {font-size:7px;}
+  .christmas-controls .campaign-benefits svg {width:21px;height:23px;}
+}
+@media(max-width:600px) {
+  .christmas-art-wrap {display:none;}
+  .christmas-mobile-art {display:block;background:#fff;}
+  .christmas-main-logo {width:82px;height:77px;}
+  .christmas-brand-row {padding-top:10px;padding-bottom:4px;}
+  .christmas-mobile-message {display:block;width:min(calc(100% - 42px),320px);height:auto;margin:3px auto 8px;}
+  .christmas-mobile-athletes {display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;overflow:hidden;}
+  .christmas-mobile-athletes>svg {display:block;width:100%;height:auto;}
+}
+@media(max-width:360px) {
+  .brand .brand-symbol,.nav .brand .brand-symbol {width:24px;height:40px;}
+  .christmas-controls .campaign-actions {gap:11px;}
+  .christmas-controls .campaign-cta {font-size:7px;gap:10px;padding:11px 12px;}
+  .christmas-controls .campaign-secondary {font-size:8px;gap:7px;}
+  .christmas-controls .campaign-benefits span {font-size:6px;}
+}
